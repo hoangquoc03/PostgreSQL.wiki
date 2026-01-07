@@ -15,7 +15,9 @@
 
 # Xem cấu trúc bảng Students,Courses,Enrollments
 <img width="785" height="479" alt="image" src="https://github.com/user-attachments/assets/20bced08-1684-4072-a23b-6c65fd8cf46e" />
-
+select * from information_schema.columns
+where table_schema ='university'
+and table_name = 'students';
 ---
 
 <img width="778" height="491" alt="image" src="https://github.com/user-attachments/assets/da755956-4516-4ad2-b10b-31ffdaf1718b" />
